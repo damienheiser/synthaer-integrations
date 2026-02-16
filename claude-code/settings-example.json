@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/main/settings-schema.json",
+  "_comment": "Example Claude Code settings with Synthaer hooks. Copy or merge into your project's .claude/settings.json",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/synthaer/session-start.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/synthaer/post-tool-use.sh"
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "compaction",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/synthaer/pre-compact.sh"
+          }
+        ]
+      }
+    ]
+  },
+  "env": {
+    "SYNTHAER_API_KEY": "",
+    "SYNTHAER_TENANT_TOKEN": "",
+    "SYNTHAER_AGENT_NAME": "claude-code",
+    "SYNTHAER_MAX_CONTEXT_TOKENS": "32000"
+  }
+}
