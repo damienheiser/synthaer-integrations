@@ -1,6 +1,8 @@
+<img src="assets/logo.svg" alt="" width="88" height="88">
+
 # Synthaer Integrations
 
-Best-practice scripts, hooks, and importers for [Synthaer](https://synthaer.ai) — The Knowledge Layer for AI Agents.
+Scripts, hooks and importers for [Synthaer](https://synthaer.ai), a knowledge service for AI agents.
 
 > Persistent memory, knowledge graphs, and semantic understanding for any AI agent.
 
@@ -136,5 +138,3 @@ This is a living repository that evolves with the Synthaer product. Contribution
 [MIT](./LICENSE)
 
 ---
-
-Built with Synthaer — giving AI agents the memory they deserve.

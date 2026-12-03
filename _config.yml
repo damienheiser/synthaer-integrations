@@ -1,0 +1,11 @@
+remote_theme: arf-io/pages-theme
+plugins:
+  - jekyll-remote-theme
+title: "Synthaer integrations"
+description: "Claude Code hooks, shell scripts and knowledge-base importers for Synthaer."
+exclude:
+  - "claude-code"
+  - "examples"
+  - "importers"
+  - "patterns"
+  - "scripts"
